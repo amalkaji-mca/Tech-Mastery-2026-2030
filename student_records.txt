@@ -1,4 +1,0 @@
-Name: Amal K Aji
-Age: 19
-Course: MCA
---------------------

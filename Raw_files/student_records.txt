@@ -1,0 +1,12 @@
+Name: Amal K Aji
+Age: 19
+Course: MCA
+--------------------
+Name: Amal
+Age: 19
+Course: INMCA
+--------------------
+Name: Amal
+Age: 19
+Course: INMCA
+--------------------
