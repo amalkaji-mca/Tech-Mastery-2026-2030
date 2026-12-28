@@ -8,7 +8,7 @@
 
 This repository is a public learning journal, technical knowledge base, and project portfolio covering programming foundations through advanced computing, applied AI, engineering practice, and career readiness.
 
-> **Current progress:** 14 daily learning entries completed, beginning with Python fundamentals and progressing through file handling.
+> **Current progress:** 16 daily learning logs are present, through Python lists and Bubble Sort. The latest entry is [Day 16](09-DAILY-LEARNING-LOG/DAY-016-LISTS-AND-BUBBLE-SORT.md).
 
 ## 🎯 Mission
 
@@ -24,22 +24,16 @@ Build durable computer science fundamentals and turn continuous learning into me
 
 | Section | Focus Area |
 | :--- | :--- |
-| [01 — Programming Foundations](01-PROGRAMMING-FOUNDATIONS/) | Python, C, Java, SQL, Dart, OOP, DSA, and problem solving |
-| [02 — Web Development](02-WEB-DEVELOPMENT/) | HTML, CSS, JavaScript, TypeScript, React, and Next.js |
-| [03 — App Development](03-APP-DEVELOPMENT/) | Flutter, Dart, React Native, Expo, architecture, and deployment |
-| [04 — Cybersecurity](04-CYBERSECURITY/) | Networking, cryptography, secure development, web security, and ethics |
-| [05 — Data Science](05-DATA-SCIENCE/) | Statistics, mathematics, NumPy, Pandas, visualization, and analysis |
-| [06 — Machine Learning](06-MACHINE-LEARNING/) | ML fundamentals, deep learning, NLP, computer vision, and MLOps |
-| [07 — Artificial Intelligence](07-ARTIFICIAL-INTELLIGENCE/) | LLMs, transformers, RAG, agents, fine-tuning, and deployment |
-| [08 — Cloud & DevOps](08-CLOUD-AND-DEVOPS/) | Linux, Docker, CI/CD, cloud, infrastructure as code, and monitoring |
-| [09 — Projects](09-PROJECTS/) | Python, web, mobile, backend, data, ML, AI, security, and capstone projects |
-| [10 — Daily Learning Log](10-DAILY-LEARNING-LOG/) | Daily objectives, concepts, code, exercises, quizzes, and reflection |
-| [11 — Backend Development](11-BACKEND-DEVELOPMENT/) | Node.js, FastAPI, REST APIs, authentication, architecture, and microservices |
-| [12 — Database Engineering](12-DATABASE-ENGINEERING/) | SQL, PostgreSQL, NoSQL, Redis, and database design |
-| [13 — Software Engineering](13-SOFTWARE-ENGINEERING/) | SDLC, requirements, architecture, testing, Git, design patterns, and Agile |
-| [14 — Advanced Computing](14-ADVANCED-COMPUTING/) | C++, Go, Rust, operating systems, distributed systems, and advanced algorithms |
-| [15 — Research & Emerging Tech](15-RESEARCH-AND-EMERGING-TECH/) | Technical papers, research methods, quantum computing, and emerging AI |
-| [16 — Career & Professional Development](16-CAREER-AND-PROFESSIONAL-DEVELOPMENT/) | Portfolios, interviews, internships, open source, and engineering career tracks |
+| [01 — Core Engineering](01-CORE-ENGINEERING/) | Programming, databases, data structures, and advanced computing |
+| [02 — Software & Product Engineering](02-SOFTWARE-AND-PRODUCT-ENGINEERING/) | Web, mobile, backend, and software engineering |
+| [03 — Cybersecurity & Digital Resilience](03-CYBERSECURITY-AND-DIGITAL-RESILIENCE/) | Networking, secure development, and security topics |
+| [04 — AI, Data & Machine Learning](04-AI-DATA-AND-MACHINE-LEARNING/) | Data science, machine learning, and artificial intelligence |
+| [05 — Robotics, Embedded Systems & IoT](05-ROBOTICS-EMBEDDED-SYSTEMS-AND-IOT/) | Robotics, embedded systems, and connected devices |
+| [06 — Cloud, Platform & DevOps](06-CLOUD-PLATFORM-AND-DEVOPS/) | Linux, cloud platforms, containers, and CI/CD |
+| [07 — Research & Emerging Technologies](07-RESEARCH-AND-EMERGING-TECHNOLOGIES/) | Research methods, technical papers, and emerging fields |
+| [08 — Professional Projects](08-PROFESSIONAL-PROJECTS/) | Applied projects and portfolio work |
+| [09 — Daily Learning Log](09-DAILY-LEARNING-LOG/) | Daily concepts, practice, and learning reflections |
+| [10 — Career & Professional Development](10-CAREER-AND-PROFESSIONAL-DEVELOPMENT/) | Career paths, interviews, and professional preparation |
 
 ## 🧰 Technology Stack
 
@@ -60,23 +54,17 @@ The curriculum and projects may include the following technologies:
 
 ```text
 Tech-Mastery-2026-2030/
-├── 01-PROGRAMMING-FOUNDATIONS/       # Core languages, OOP, DSA, and problem solving
-├── 02-WEB-DEVELOPMENT/               # Frontend and modern web frameworks
-├── 03-APP-DEVELOPMENT/               # Mobile apps and application deployment
-├── 04-CYBERSECURITY/                 # Defensive security and networking
-├── 05-DATA-SCIENCE/                  # Statistics and data analysis
-├── 06-MACHINE-LEARNING/              # Models, evaluation, and MLOps
-├── 07-ARTIFICIAL-INTELLIGENCE/       # LLMs, agents, RAG, and AI deployment
-├── 08-CLOUD-AND-DEVOPS/              # Linux, containers, CI/CD, and cloud
-├── 09-PROJECTS/                      # Applied portfolio projects
-├── 10-DAILY-LEARNING-LOG/            # Day-by-day progress
-├── 11-BACKEND-DEVELOPMENT/           # APIs, services, and backend architecture
-├── 12-DATABASE-ENGINEERING/          # Relational and distributed data systems
-├── 13-SOFTWARE-ENGINEERING/          # Engineering processes and quality
-├── 14-ADVANCED-COMPUTING/            # Systems, distributed computing, and systems languages
-├── 15-RESEARCH-AND-EMERGING-TECH/    # Research and emerging fields
-├── 16-CAREER-AND-PROFESSIONAL-DEVELOPMENT/
-├── student_records.txt               # Example output generated during file-handling practice
+├── 01-CORE-ENGINEERING/
+├── 02-SOFTWARE-AND-PRODUCT-ENGINEERING/
+├── 03-CYBERSECURITY-AND-DIGITAL-RESILIENCE/
+├── 04-AI-DATA-AND-MACHINE-LEARNING/
+├── 05-ROBOTICS-EMBEDDED-SYSTEMS-AND-IOT/
+├── 06-CLOUD-PLATFORM-AND-DEVOPS/
+├── 07-RESEARCH-AND-EMERGING-TECHNOLOGIES/
+├── 08-PROFESSIONAL-PROJECTS/
+├── 09-DAILY-LEARNING-LOG/
+├── 10-CAREER-AND-PROFESSIONAL-DEVELOPMENT/
+├── Raw_files/
 └── README.md
 ```
 
@@ -94,36 +82,24 @@ cd Tech-Mastery-2026-2030
 
 Recommended starting points:
 
-1. Read [Programming Foundations](01-PROGRAMMING-FOUNDATIONS/) for the current core curriculum.
-2. Open [Python practice](01-PROGRAMMING-FOUNDATIONS/Python/) to run the example programs.
-3. Follow the [Daily Learning Log](10-DAILY-LEARNING-LOG/) for the latest completed lessons.
-4. Browse the project folders as work becomes available.
+1. Read [Core Engineering](01-CORE-ENGINEERING/) for programming and computer science foundations.
+2. Browse [Python practice](01-CORE-ENGINEERING/Programming/Python/).
+3. Follow the [Daily Learning Log](09-DAILY-LEARNING-LOG/) for the latest documented lessons.
+4. Explore the other roadmap areas as they are developed.
 
 ## 🐍 Running Python Examples
 
 Python examples can be run directly from the repository:
 
 ```bash
-python3 01-PROGRAMMING-FOUNDATIONS/Python/day14.py
+python3 01-CORE-ENGINEERING/Programming/Python/DAY_14/day14.py
 ```
 
 Some examples accept interactive input and may create or update local files.
 
 ## 📈 Current Progress
 
-- [x] Create a structured four-year learning roadmap
-- [x] Begin Python fundamentals
-- [x] Document daily lessons and practical exercises
-- [x] Practice variables, operators, conditions, loops, functions, collections, strings, and file handling
-- [ ] Develop object-oriented and data structures skills
-- [ ] Build responsive web applications
-- [ ] Develop mobile or desktop applications
-- [ ] Practice cybersecurity fundamentals
-- [ ] Complete data science projects
-- [ ] Build and evaluate machine learning models
-- [ ] Develop artificial intelligence applications
-- [ ] Deploy cloud-native solutions
-- [ ] Publish complete portfolio case studies
+There are **16 daily learning-log files**, numbered Day 001 through Day 016. The latest entry covers lists and Bubble Sort and is marked completed. The 10 roadmap folders organize the broader curriculum; their presence alone does not mean each subject or project is complete. See the [learning log](09-DAILY-LEARNING-LOG/) for the recorded day-by-day work.
 
 ## 🤝 Contributing
 
