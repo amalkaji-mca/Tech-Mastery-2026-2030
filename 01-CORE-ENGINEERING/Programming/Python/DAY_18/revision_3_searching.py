@@ -22,4 +22,9 @@ while low<=high:
     if lst[mid]==search:
         print("Number found at index",mid)
         break
-    elif 
+    elif lst[mid]<search:
+        low=mid+1
+    else:
+        high=mid-1
+else:
+    print("Not found")
