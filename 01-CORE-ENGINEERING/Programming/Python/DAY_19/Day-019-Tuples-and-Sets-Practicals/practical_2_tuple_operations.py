@@ -1,0 +1,8 @@
+numbers = (10, 20, 30, 20, 40, 20, 50)
+print('Count=',numbers.count(20))
+print('Index=',numbers.index(40))
+print('Elements=',numbers[0:3])
+print('Reverse=',numbers[::-1])
+print(f"Total={sum(numbers)}")
+print(f"Maximum={max(numbers)}")
+print(f"Minimum={min(numbers)}")
