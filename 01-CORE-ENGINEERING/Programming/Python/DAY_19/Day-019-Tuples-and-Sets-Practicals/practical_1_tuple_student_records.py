@@ -1,0 +1,13 @@
+name=input("Enter student name:")
+age=int(input("Enter student age:"))
+mark=int(input("Enter mark scored:"))
+course=input("Enter course name:")
+tp=(name,age,mark,course)
+n=tp[0]
+a=tp[1]
+m=tp[2]
+c=tp[3]
+print("Name=",n)
+print("Age=",a)
+print('Mark=',m)
+print('Course=',c)
