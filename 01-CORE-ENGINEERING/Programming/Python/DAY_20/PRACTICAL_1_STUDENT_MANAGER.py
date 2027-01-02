@@ -1,0 +1,10 @@
+dic={
+    'name':'Amal',
+    'age':19,
+    'course':'mca',
+    'mark':9.1
+}
+print(dic)
+dic['mark']=9.27
+dic['college']='ajce'
+print(dic)
